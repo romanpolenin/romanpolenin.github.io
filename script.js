@@ -138,14 +138,7 @@ const projects = {
             "images/lilo-9.jpg",
             "images/lilo-10.jpg",
             "images/lilo-11.jpg",
-            "images/lilo-12.jpg",
-            "images/lilo-13.jpg",
-            "images/lilo-14.jpg",
-            "images/lilo-15.jpg",
-            "images/lilo-16.jpg",
-            "images/lilo-17.jpg",
-            "images/lilo-18.jpg",
-            "images/lilo-19.jpg"
+            "images/lilo-12.jpg"
         ]
     },
 
